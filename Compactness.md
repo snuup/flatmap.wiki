@@ -12,7 +12,7 @@ Original Pbf File = 66.12 GB
 
 ## Measurements:
 
-planet.pbf = planet-140122.pbf so this was january 2022
+planet.pbf = planet-140122.pbf so this was January 2022
 
 **66.117.018.734** planet.pbf
 
