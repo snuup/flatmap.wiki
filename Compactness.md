@@ -1,3 +1,15 @@
+## Summary
+
+Original Pbf File = 66.12 GB
+
+| | FlatMap | Pbf (no meta, locations on ways) |
+|:-|:-|:-|
+| uncompressed | 72.125.314.843 | 84.920.749.729 |
+| compressed bz2 | 55.907.932.608 | 54.290.110.221 |
+
+
+
+
 ## Measurements:
 
 planet.pbf = planet-140122.pbf so this was january 2022
@@ -18,22 +30,7 @@ We now apply full file compression on this file, to see that the blockwise file 
 
 The FlatMap file is:
 
-**72.125.314.843** planet.fm
-
-and is compressed 
-
-**48.361.037.199** planet.fm.7z
+**72.125.314.843** planet.fm<br/>
+**48.361.037.199** planet.fm.7z<br/>
 **55.907.932.608** planet.fm.bz2
-
-## Summary
-
-original pbf = 66.117.018.734
-
-
-| | FlatMap | Pbf (no meta, locations on ways) |
-|:-|:-|:-|
-| uncompressed | 72.125.314.843 | 84.920.749.729 |
-| compressed bz2 | 55.907.932.608 | 54.290.110.221 |
-
-
 
