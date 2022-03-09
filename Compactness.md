@@ -2,7 +2,7 @@
 
 planet.pbf = planet-140122.pbf so this was january 2022
 
-**66.117.018.734** planet-140122.pbf
+**66.117.018.734** planet.pbf
 
 This is the original planet file. Its compactness origins from efficient encoding (varint, delta) and blockwise compression. To distinguish the 2 sources of compactness we unpack the blocks so that only the effect of encoding remains. Nearby we also remove metadata, which is not yet supported in FlatMap and also due to European law is often avoided anyway. This gives us
 
