@@ -1,5 +1,7 @@
 # FlatMap - a compact binary file format for fast random access.
 
+[Compactness]
+
 ## Compactness measurements:
 
 planet.pbf = planet-140122.pbf so this was january 2022
